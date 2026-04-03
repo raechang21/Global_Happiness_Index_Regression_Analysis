@@ -1,0 +1,1 @@
+# Global_Happiness_Index_Regression_Analysis
