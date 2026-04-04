@@ -39,7 +39,12 @@ Fundamental assumption tests were conducted on the finalized multiple regression
 
 ## Environment
 
+### Dependencies
 This project is developed using R. Please ensure your environment has the following core packages installed:
 * `tidyverse`: For data importation, cleaning, and structural manipulation.
 * `MASS`: For model construction using the `stepAIC` algorithm.
 * `car`: For multicollinearity diagnostics using the `vif` function.
+
+### How to Run
+1. Place the dataset `World_Happiness_Index.csv` and the script `World_Happiness.R` in the same working directory.
+2. Execute the script in R or RStudio. The console will sequentially output the correlation matrices, VIF diagnostic reports, feature selection results, and the `summary()` statistical outputs of the final models for each phase.
